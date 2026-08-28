@@ -1,0 +1,200 @@
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6; 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+header {
+    position: relative;
+    background-image: url('../IMG/bannermota.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: gray;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: gray;
+    color: #fff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.cta-button:hover {
+    background-color: white;
+    color: black;
+}
+
+section {
+    margin: 40px 0;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.event-image {
+    width: 100%;
+    max-height: 270px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+#programacao {
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 100%;
+}
+
+.programacao-container {
+    display: flex;
+    justify-content: space-between; /* Distribui os itens com espaГ§os entre eles */
+    gap: 20px; /* EspaГ§o entre os elementos */
+    flex-wrap: wrap; /* Permite que os itens que nГЈo couberem na linha atual, se movam para a linha seguinte */
+}
+
+.evento {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    width: 22%; /* Define a largura dos eventos, ajustando conforme necessГЎrio */
+    box-sizing: border-box; /* Garante que o padding nГЈo afete a largura total */
+}
+
+#a{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+
+}
+
+.evento {
+    padding: 20px;
+    border-left: 5px solid black;
+}
+
+.evento h3 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, button {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: gray;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    background-color: black;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        min-height: 150px;
+        padding: 10px 0;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        padding: 0;
+    }
+
+    header div {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .programacao-container {
+        flex-direction: column; 
+        gap: 20px;
+    }
+
+    .evento {
+        width: 100%; 
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    h2{
+        text-align: center;
+    }
+}
